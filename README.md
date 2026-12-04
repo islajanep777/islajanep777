@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F8C8DC,50:F4A6C1,100:E78FB3&height=220&section=header&text=isla&fontSize=75&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20%2B%20Artificial%20Intelligence&descSize=18&descAlignY=60"/>
+<img width="100%" src="./banner.png" alt="Isla's Pink Tulip Banner"/>
 
 ### ✿  𓍢ִ໋🌷͙֒ computer science • artificial intelligence • creative design ★ ✿
 
