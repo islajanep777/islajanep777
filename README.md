@@ -149,10 +149,9 @@ A Java academic project implementing ATM features using basic data structures.
 
 ### Completed / In Progress
 
-- CS50x: Introduction to Computer Science
-- CS50P: Introduction to Programming with Python
-- Biology Meets Programming: Bioinformatics for Beginners
-- Associate Data Scientist in Python
+- Python FreeCodeCamp
+- JavaScript FreeCodeCamp
+- Responsive Web Design FreeCodeCamp
 
 ---
 
