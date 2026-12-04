@@ -1,58 +1,66 @@
 
 <div align="center">
 
-<img width="100%" src="./banner.png" alt="Isla's Pink Tulip Banner"/>
+<img width="100%" src="./got-banner.png" alt="House Isla Banner"/>
 
-### ✿  𓍢ִ໋🌷͙֒ computer science • artificial intelligence • creative design ★ ✿
+### ⚔ 𝐇𝐎𝐔𝐒𝐄 𝐈𝐒𝐋𝐀 ⚔
 
-![Artificial Intelligence](https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-F8D3E0?style=for-the-badge)
-![Development](https://img.shields.io/badge/DEVELOPMENT-F4B6CC?style=for-the-badge)
-![Creative Design](https://img.shields.io/badge/CREATIVE_DESIGN-FFD9E8?style=for-the-badge)
+*Computer Science • Artificial Intelligence • Creative Design*
+
+![Artificial Intelligence](https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-641F28?style=for-the-badge)
+![Development](https://img.shields.io/badge/DEVELOPMENT-303840?style=for-the-badge)
+![Creative Design](https://img.shields.io/badge/CREATIVE_DESIGN-C3AD81?style=for-the-badge)
+
+*❖ Knowledge is power. ❖*
 
 </div>
 
 ---
 
-# ✿ About Me
+## ♛ 𝐀𝐛𝐨𝐮𝐭 𝐌𝐞
 
-Hi! I'm **Isla**, a second-year Computer Science student specializing in Artificial Intelligence.
+Hi! I'm **Isla**, a second-year Computer Science student specializing in Artificial Intelligence at the University of Cebu.
 
-I’m interested in **artificial intelligence, software development, and creative design**. I enjoy building projects while improving my technical and creative skills at the same time.
+I am interested in **artificial intelligence, software development, and creative design**. I enjoy transforming ideas into projects while continuously improving my technical and creative skills.
 
-Outside of tech, I love **graphic and layout design, hiking, diving, swimming, and adventures**.
+Beyond the realm of technology, I enjoy graphic and layout design, hiking, diving, swimming, and exploring new places.
 
-### ★ 🌸 ᯓᡣ𐭩 learning, creating, and growing one project at a time ᯓᡣ𐭩 🌸 ★
+<div align="center">
+
+*⚔ A mind needs books as a sword needs a whetstone. ⚔*
+
+</div>
 
 ---
 
-# ★ Featured Projects
+## ⚔ 𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐝 𝐏𝐫𝐨𝐣𝐞𝐜𝐭𝐬
 
 <table>
 <tr>
 <td width="50%">
 
-### ✿ AI Tutor — Hint Generator
+### 🐺 AI Tutor — Hint Generator
 
-An educational AI system that gives **hints instead of direct answers**.
+An educational AI system that provides hints instead of directly giving students the answers.
 
 **Technologies:** Python, NLP, TF-IDF, Gradio
 
 **Focus:** Artificial intelligence and academic integrity.
 
-<a href="https://github.com/islajanep777/FundAIFinalProject">View project ↗</a>
+<a href="https://github.com/islajanep777/FundAIFinalProject">Explore project ↗</a>
 
 </td>
 <td width="50%">
 
-### ★ ClassQuest
+### 🐉 ClassQuest
 
-A web-based academic project with interactive learning and admin features.
+A web-based academic project with interactive learning and administrative features.
 
 **Technologies:** PHP, HTML, CSS, MySQL
 
 **Focus:** Web development and database management.
 
-<a href="https://github.com/islajanep777/YOUR_REPO">View project ↗</a>
+<a href="https://github.com/islajanep777/YOUR_REPO">Explore project ↗</a>
 
 </td>
 </tr>
@@ -60,28 +68,28 @@ A web-based academic project with interactive learning and admin features.
 <tr>
 <td width="50%">
 
-### 🌸 SnapKkura
+### 🥀 SnapKkura
 
-A creative photo booth web application combining code and design.
+A creative photo booth web application combining programming and visual design.
 
 **Technologies:** HTML, CSS, JavaScript, PHP
 
-**Focus:** Frontend design and user experience.
+**Focus:** Frontend development and user experience.
 
-<a href="https://github.com/islajanep777/YOUR_REPO">View project ↗</a>
+<a href="https://github.com/islajanep777/YOUR_REPO">Explore project ↗</a>
 
 </td>
 <td width="50%">
 
-### ✿ Java ATM System
+### 🦁 Java ATM System
 
-A Java academic project implementing ATM features using basic data structures.
+An academic Java project implementing ATM operations using fundamental data structures.
 
 **Technologies:** Java
 
 **Focus:** Stacks, queues, and linked lists.
 
-<a href="https://github.com/islajanep777/YOUR_REPO">View project ↗</a>
+<a href="https://github.com/islajanep777/YOUR_REPO">Explore project ↗</a>
 
 </td>
 </tr>
@@ -89,86 +97,97 @@ A Java academic project implementing ATM features using basic data structures.
 
 ---
 
-# 🌷 Current Focus
+## ☩ 𝐂𝐮𝐫𝐫𝐞𝐧𝐭 𝐐𝐮𝐞𝐬𝐭𝐬
 
-- **01** — Artificial intelligence and machine learning fundamentals
-- **02** — Python and Java programming
-- **03** — Web development and database management
-- **04** — Data structures and algorithms
-- **05** — Graphic design and user interface design
-- **06** — Building practical projects and improving my technical skills
+- **I.** Artificial intelligence and machine learning
+- **II.** Python and Java programming
+- **III.** Web development and database management
+- **IV.** Data structures and algorithms
+- **V.** Graphic and user interface design
+- **VI.** Building projects and mastering new technologies
 
 ---
 
-# ★ Tools & Technologies ✿
+## ⚒ 𝐓𝐡𝐞 𝐀𝐫𝐦𝐨𝐫𝐲 — Tools & Technologies
 
 <div align="center">
 
-### Programming Languages
+### ⚔ Programming Languages
 
-![Python](https://img.shields.io/badge/Python-F8D3E0?style=for-the-badge&logo=python&logoColor=7A294E)
-![Java](https://img.shields.io/badge/Java-F4B6CC?style=for-the-badge)
-![PHP](https://img.shields.io/badge/PHP-FFD9E8?style=for-the-badge&logo=php&logoColor=7A294E)
-![JavaScript](https://img.shields.io/badge/JavaScript-F8D3E0?style=for-the-badge&logo=javascript&logoColor=7A294E)
+![Python](https://img.shields.io/badge/PYTHON-C3AD81?style=for-the-badge&logo=python&logoColor=121820)
+![Java](https://img.shields.io/badge/JAVA-641F28?style=for-the-badge)
+![PHP](https://img.shields.io/badge/PHP-303840?style=for-the-badge&logo=php&logoColor=DADDE2)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-C3AD81?style=for-the-badge&logo=javascript&logoColor=121820)
 
-### Web Development & Database
+### ♜ Web Development & Database
 
-![HTML5](https://img.shields.io/badge/HTML5-F4B6CC?style=for-the-badge&logo=html5&logoColor=7A294E)
-![CSS3](https://img.shields.io/badge/CSS3-FFD9E8?style=for-the-badge&logo=css3&logoColor=7A294E)
-![MySQL](https://img.shields.io/badge/MySQL-F8D3E0?style=for-the-badge&logo=mysql&logoColor=7A294E)
+![HTML5](https://img.shields.io/badge/HTML5-641F28?style=for-the-badge&logo=html5&logoColor=DADDE2)
+![CSS3](https://img.shields.io/badge/CSS3-303840?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MYSQL-C3AD81?style=for-the-badge&logo=mysql&logoColor=121820)
 
-### Artificial Intelligence & Data
+### 🐉 Artificial Intelligence & Data
 
-![Pandas](https://img.shields.io/badge/Pandas-F4B6CC?style=for-the-badge&logo=pandas&logoColor=7A294E)
-![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-FFD9E8?style=for-the-badge&logo=scikitlearn&logoColor=7A294E)
-![Gradio](https://img.shields.io/badge/Gradio-F8D3E0?style=for-the-badge&logo=gradio&logoColor=7A294E)
+![Pandas](https://img.shields.io/badge/PANDAS-303840?style=for-the-badge&logo=pandas&logoColor=DADDE2)
+![Scikit Learn](https://img.shields.io/badge/SCIKIT_LEARN-C3AD81?style=for-the-badge&logo=scikitlearn&logoColor=121820)
+![Gradio](https://img.shields.io/badge/GRADIO-641F28?style=for-the-badge&logo=gradio&logoColor=DADDE2)
 
-### Tools
+### ♛ Development & Creative Tools
 
-![GitHub](https://img.shields.io/badge/GitHub-F4B6CC?style=for-the-badge&logo=github&logoColor=7A294E)
-![VS Code](https://img.shields.io/badge/VS_Code-FFD9E8?style=for-the-badge)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F8D3E0?style=for-the-badge&logo=googlecolab&logoColor=7A294E)
-![Figma](https://img.shields.io/badge/Figma-F4B6CC?style=for-the-badge&logo=figma&logoColor=7A294E)
-![Canva](https://img.shields.io/badge/Canva-FFD9E8?style=for-the-badge&logo=canva&logoColor=7A294E)
+![GitHub](https://img.shields.io/badge/GITHUB-303840?style=for-the-badge&logo=github&logoColor=DADDE2)
+![VS Code](https://img.shields.io/badge/VS_CODE-C3AD81?style=for-the-badge)
+![Google Colab](https://img.shields.io/badge/GOOGLE_COLAB-641F28?style=for-the-badge&logo=googlecolab&logoColor=DADDE2)
+![Figma](https://img.shields.io/badge/FIGMA-303840?style=for-the-badge&logo=figma&logoColor=DADDE2)
+![Canva](https://img.shields.io/badge/CANVA-C3AD81?style=for-the-badge&logo=canva&logoColor=121820)
 
 </div>
 
 ---
 
-# ✿ GitHub Activity ★
+## ♜ 𝐂𝐡𝐫𝐨𝐧𝐢𝐜𝐥𝐞𝐬 — GitHub Activity
 
 <div align="center">
 
-<img width="85%" src="https://streak-stats.demolab.com?user=islajanep777&theme=transparent&hide_border=true&ring=F4A6C1&fire=F4A6C1&currStreakNum=F4A6C1&sideNums=F4A6C1&currStreakLabel=F4A6C1&sideLabels=E78FB3&dates=C97A98"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=islajanep777&theme=transparent&hide_border=true&ring=C3AD81&fire=9E3440&currStreakNum=C3AD81&sideNums=C3AD81&currStreakLabel=C3AD81&sideLabels=C3AD81&dates=999999&stroke=641F28"/>
+
+*Every contribution is another chapter in the story.*
 
 </div>
 
 ---
 
-# 🌸 Courses & Certifications
+## 📜 𝐓𝐡𝐞 𝐂𝐢𝐭𝐚𝐝𝐞𝐥 — Courses & Learning
 
-### Completed / In Progress
+### Currently Learning
 
-- Python FreeCodeCamp
-- JavaScript FreeCodeCamp
-- Responsive Web Design FreeCodeCamp
+- Artificial Intelligence
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Web Development
+
+<!-- Add your actual certifications here -->
 
 ---
 
-# ★ Beyond the Screen ✿
+## ❖ 𝐁𝐞𝐲𝐨𝐧𝐝 𝐭𝐡𝐞 𝐑𝐞𝐚𝐥𝐦
 
-🎨 Graphic & layout design  
-🌷 Flowers, soft aesthetics, and visual creativity  
-🥾 Hiking and outdoor adventures  
-🌊 Diving and swimming  
-💻 Exploring technology and building projects  
+- 🎨 Graphic and layout design
+- 🏔️ Hiking and outdoor adventures
+- 🌊 Diving and swimming
+- 📖 Exploring new knowledge
+- ⚔ Learning and overcoming challenges
 
 ---
 
 <div align="center">
 
-### ✿ ★ thank you for visiting my profile ★ ✿
+### ━━━━━━━ ⚔ ♛ ⚔ ━━━━━━━
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F8C8DC,50:F4A6C1,100:E78FB3&height=120&section=footer"/>
+### 𝐓𝐡𝐞 𝐍𝐨𝐫𝐭𝐡 𝐑𝐞𝐦𝐞𝐦𝐛𝐞𝐫𝐬.
+
+*Code with purpose. Create with passion.*
+
+![Profile Views](https://komarev.com/ghpvc/?username=islajanep777&color=641F28&style=for-the-badge&label=VISITORS+OF+THE+REALM)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:121820,50:303840,100:641F28&height=100&section=footer"/>
 
 </div>
