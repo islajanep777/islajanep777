@@ -81,15 +81,15 @@ A creative photo booth web application combining programming and visual design.
 </td>
 <td width="50%">
 
-### 🦁 Java ATM System
+### 🦁 Shopping Cart System
 
-An academic Java project implementing ATM operations using fundamental data structures.
+A console-based online shopping cart system developed using Python. 
 
-**Technologies:** Java
+**Technologies:** Python
 
-**Focus:** Stacks, queues, and linked lists.
+**Focus:** Object Oriented Programming (Encapsulation, Abstraction, Inheritance, Polymorphism, Composition)
 
-<a href="https://github.com/islajanep777/YOUR_REPO">Explore project ↗</a>
+<a href="https://github.com/islajanep777/Shopping-Cart-System-OOP-Final-Project-.git">Explore project ↗</a>
 
 </td>
 </tr>
