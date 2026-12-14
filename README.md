@@ -5,7 +5,7 @@
 
 ### ⚔ 𝐇𝐎𝐔𝐒𝐄 𝐈𝐒𝐋𝐀 ⚔
 
-*Computer Science • Artificial Intelligence • Creative Design*
+*Computer Science • Artificial Intelligence • Aspiring Data Engineer*
 
 ![Artificial Intelligence](https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-641F28?style=for-the-badge)
 ![Development](https://img.shields.io/badge/DEVELOPMENT-303840?style=for-the-badge)
@@ -21,9 +21,9 @@
 
 Hi! I'm **Isla**, a second-year Computer Science student specializing in Artificial Intelligence at the University of Cebu.
 
-I am interested in **artificial intelligence, software development, and creative design**. I enjoy transforming ideas into projects while continuously improving my technical and creative skills.
+I am interested in **artificial intelligence and data engineeering**. I enjoy transforming ideas into projects while continuously improving my technical and creative skills.
 
-Beyond the realm of technology, I enjoy graphic and layout design, hiking, diving, swimming, and exploring new places.
+Beyond the realm of technology, I enjoy outside adventures such as hiking, diving, swimming, and exploring new places.
 
 <div align="center">
 
@@ -103,7 +103,7 @@ A console-based online shopping cart system developed using Python.
 - **II.** Python and Java programming
 - **III.** Web development and database management
 - **IV.** Data structures and algorithms
-- **V.** Graphic and user interface design
+- **V.** Data engineering
 - **VI.** Building projects and mastering new technologies
 
 ---
@@ -160,9 +160,10 @@ A console-based online shopping cart system developed using Python.
 ### Currently Learning
 
 - Artificial Intelligence
-- Data Structures and Algorithms
+- Data Engineering
 - Object-Oriented Programming
 - Web Development
+- Relational Database
 
 <!-- Add your actual certifications here -->
 
