@@ -87,7 +87,7 @@ A console-based online shopping cart system developed using Python.
 
 **Technologies:** Python
 
-**Focus:** Object Oriented Programming (Encapsulation, Abstraction, Inheritance, Polymorphism, Composition)
+**Focus:** Object Oriented Programming 
 
 <a href="https://github.com/islajanep777/Shopping-Cart-System-OOP-Final-Project-.git">Explore project ↗</a>
 
